@@ -22,6 +22,26 @@
    ],
    "url": "https://hirify.me/en/motion-design-remote-jobs"
   },
+  "agendadoprodutordesignergrfico|": {
+   "acronym": "Designer Gráfico · Agenda do Produtor",
+   "category": "grafico",
+   "company": "Agenda do Produtor",
+   "deadline": "2027-01-07",
+   "id": 168,
+   "kind": "brasil",
+   "level": null,
+   "location": "Remoto (Brasil)",
+   "name": "Designer Gráfico",
+   "posted": null,
+   "real_deadline": false,
+   "reminded": [],
+   "salary": null,
+   "topics": [
+    "graphic",
+    "remote"
+   ],
+   "url": "https://www.agendadoprodutor.com/vagas/vaga-95991.htm"
+  },
   "agrathaprojetistademveisplanejados|": {
    "acronym": "Projetista de Móveis Planejados · AGRATHA",
    "category": "moveis",
@@ -63,6 +83,26 @@
     "remote"
    ],
    "url": "https://wellfound.com/role/r/motion-graphic-designer"
+  },
+  "annimapublicidadedesigndesignergrfico|": {
+   "acronym": "Designer Gráfico · Anônima Publicidade & Design",
+   "category": "grafico",
+   "company": "Anônima Publicidade & Design",
+   "deadline": "2027-01-07",
+   "id": 167,
+   "kind": "brasil",
+   "level": null,
+   "location": "Remoto (Brasil)",
+   "name": "Designer Gráfico",
+   "posted": null,
+   "real_deadline": false,
+   "reminded": [],
+   "salary": null,
+   "topics": [
+    "graphic",
+    "remote"
+   ],
+   "url": "https://br.linkedin.com/jobs/view/designer-gr%C3%A1fico-at-an%C3%B4nima-publicidade-design-4325847920"
   },
   "ardormedia2dmotiondesigner|lea": {
    "acronym": "2D Motion Designer (креативщик / монтажер) · Ardor Media",
@@ -191,6 +231,27 @@
    ],
    "url": "https://www.behance.net/joblist/fulltime/370411/Freelance-Video-Editor-Motion-Designer-3D-Animator-(Remote)"
   },
+  "br2branddesignerpjremoto|": {
+   "acronym": "Brand Designer PJ – Remoto · BR2",
+   "category": "grafico",
+   "company": "BR2",
+   "deadline": "2027-01-03",
+   "id": 163,
+   "kind": "brasil",
+   "level": null,
+   "location": "Remoto (Brasil)",
+   "name": "Brand Designer PJ – Remoto",
+   "posted": "2026-12-04",
+   "real_deadline": false,
+   "reminded": [],
+   "salary": null,
+   "topics": [
+    "brand",
+    "pj",
+    "remoto"
+   ],
+   "url": "https://br.indeed.com/q-brand-designer-pj-l-remoto-vagas.html"
+  },
   "brightscoutdesignerdeprodutouiux|": {
    "acronym": "Designer de Produto (UI/UX) · BrightScout",
    "category": "produto",
@@ -227,6 +288,49 @@
    "real_deadline": false,
    "reminded": [],
    "salary": null,
+   "topics": [
+    "product",
+    "design",
+    "remote"
+   ],
+   "url": "https://weworkremotely.com/remote-jobs-product-designer"
+  },
+  "carrotmanagerproductdesign|lea": {
+   "acronym": "Manager, Product Design · Carrot",
+   "category": "produto",
+   "company": "Carrot",
+   "deadline": "2026-12-26",
+   "id": 178,
+   "kind": "mundo",
+   "level": "lead",
+   "location": "Remoto (Worldwide)",
+   "name": "Manager, Product Design",
+   "posted": "2026-11-26",
+   "real_deadline": false,
+   "reminded": [],
+   "salary": null,
+   "topics": [
+    "product",
+    "design",
+    "management",
+    "remote"
+   ],
+   "url": "https://weworkremotely.com/remote-jobs-product-designer"
+  },
+  "catakorproductdesigner|ple": {
+   "acronym": "Product Designer · Cata‑Kor",
+   "category": "uiux",
+   "company": "Cata‑Kor",
+   "deadline": "2026-12-24",
+   "id": 176,
+   "kind": "mundo",
+   "level": "pleno",
+   "location": "Remoto (Worldwide)",
+   "name": "Product Designer",
+   "posted": "2026-11-24",
+   "real_deadline": false,
+   "reminded": [],
+   "salary": "$10,000 - $25,000 USD",
    "topics": [
     "product",
     "design",
@@ -528,7 +632,29 @@
    "salary": null,
    "topics": [
     "brand",
-    "contract"
+    "contract",
+    "remote"
+   ],
+   "url": "https://dribbble.com/remote-design-jobs"
+  },
+  "dribbblegraphicdesigneraispecialist|": {
+   "acronym": "Graphic Designer / AI Specialist · Dribbble",
+   "category": "grafico",
+   "company": "Dribbble",
+   "deadline": "2027-01-07",
+   "id": 171,
+   "kind": "mundo",
+   "level": null,
+   "location": "Remoto (Worldwide)",
+   "name": "Graphic Designer / AI Specialist",
+   "posted": null,
+   "real_deadline": false,
+   "reminded": [],
+   "salary": null,
+   "topics": [
+    "graphic",
+    "ai",
+    "remote"
    ],
    "url": "https://dribbble.com/remote-design-jobs"
   },
@@ -574,6 +700,27 @@
     "product"
    ],
    "url": "https://wellfound.com/jobs/2368747-lead-product-designer-ui-ux"
+  },
+  "elationhealthproductdesigner|ple": {
+   "acronym": "Product Designer · Elation Health",
+   "category": "uiux",
+   "company": "Elation Health",
+   "deadline": "2026-12-22",
+   "id": 179,
+   "kind": "mundo",
+   "level": "pleno",
+   "location": "Remoto (Worldwide)",
+   "name": "Product Designer",
+   "posted": "2026-11-22",
+   "real_deadline": false,
+   "reminded": [],
+   "salary": null,
+   "topics": [
+    "product",
+    "design",
+    "remote"
+   ],
+   "url": "https://weworkremotely.com/remote-jobs-product-designer"
   },
   "electrifygraphicdesigner|": {
    "acronym": "Graphic Designer · Electrify",
@@ -702,9 +849,9 @@
    "url": "https://br.linkedin.com/jobs/view/product-designer-ux-ui-at-foundey-ui-ux-design-agency-4352353491"
   },
   "freelanceradareditoradevdeomotiondesigner|": {
-   "acronym": "Editor(a) de Vídeo & Motion Designer · FreelanceRadar",
+   "acronym": "Editor(a) de Vídeo & Motion Designer · Freelanceradar",
    "category": "motion",
-   "company": "FreelanceRadar",
+   "company": "Freelanceradar",
    "deadline": "2027-01-03",
    "id": 158,
    "kind": "brasil",
@@ -718,9 +865,31 @@
    "topics": [
     "editor de vídeo",
     "motion graphics",
-    "pj"
+    "premiere",
+    "after effects"
    ],
    "url": "https://www.freelanceradar.co/br/vaga/94aa20fd-4d09-47b2-a80a-d7843ee6905e"
+  },
+  "fuseglobalsocialmediacontentcreatorugcpizzaindustry|": {
+   "acronym": "Social Media Content Creator (UGC/Pizza industry) · FuseGlobal",
+   "category": "grafico",
+   "company": "FuseGlobal",
+   "deadline": "2027-01-07",
+   "id": 172,
+   "kind": "mundo",
+   "level": null,
+   "location": "Remoto (USA)",
+   "name": "Social Media Content Creator (UGC/Pizza industry)",
+   "posted": null,
+   "real_deadline": false,
+   "reminded": [],
+   "salary": "$75,000 - $99,999 USD",
+   "topics": [
+    "social media",
+    "content creation",
+    "UGC"
+   ],
+   "url": "https://weworkremotely.com/remote-jobs-Graphic%20Design"
   },
   "g4soluesemrhdesignerprojetistademveisremoto|": {
    "acronym": "Designer - Projetista de Móveis - REMOTO · G4 Soluções em RH",
@@ -826,6 +995,26 @@
    ],
    "url": "https://dynamitejobs.co/skill/remote-graphic-design-jobs"
   },
+  "growingcultureillustratorremote|": {
+   "acronym": "Illustrator (Remote) · Growing Culture",
+   "category": "grafico",
+   "company": "Growing Culture",
+   "deadline": "2027-01-07",
+   "id": 170,
+   "kind": "mundo",
+   "level": null,
+   "location": "Remoto (Worldwide)",
+   "name": "Illustrator (Remote)",
+   "posted": null,
+   "real_deadline": false,
+   "reminded": [],
+   "salary": null,
+   "topics": [
+    "illustration",
+    "remote"
+   ],
+   "url": "https://x.com/vagadesign?lang=en"
+  },
   "growthassistantainativemotiondesigner|": {
    "acronym": "AI Native Motion Designer · GrowthAssistant",
    "category": "motion",
@@ -888,6 +1077,28 @@
     "remote"
    ],
    "url": "https://weworkremotely.com/remote-jobs-product-design"
+  },
+  "gustoincstaffproductdesigner|sen": {
+   "acronym": "Staff Product Designer · Gusto, Inc.",
+   "category": "uiux",
+   "company": "Gusto, Inc.",
+   "deadline": "2026-12-18",
+   "id": 180,
+   "kind": "mundo",
+   "level": "senior",
+   "location": "Remoto (Worldwide)",
+   "name": "Staff Product Designer",
+   "posted": "2026-11-18",
+   "real_deadline": false,
+   "reminded": [],
+   "salary": null,
+   "topics": [
+    "product",
+    "design",
+    "staff",
+    "remote"
+   ],
+   "url": "https://uiuxdesignerjobs.com/jobs/mid-level-product-designer"
   },
   "halonentertainmentvisualizationsupervisor|": {
    "acronym": "Visualization Supervisor · Halon Entertainment",
@@ -1078,6 +1289,48 @@
     "medical devices"
    ],
    "url": "https://www.indeed.com/q-industrial-designer-jobs.html"
+  },
+  "indeedflexibleremote3dmotiondesigner|": {
+   "acronym": "Flexible Remote 3D Motion Designer · Indeed",
+   "category": "motion",
+   "company": "Indeed",
+   "deadline": "2027-01-06",
+   "id": 184,
+   "kind": "mundo",
+   "level": null,
+   "location": "Remoto (Worldwide)",
+   "name": "Flexible Remote 3D Motion Designer",
+   "posted": "2026-12-07",
+   "real_deadline": false,
+   "reminded": [],
+   "salary": null,
+   "topics": [
+    "3D",
+    "motion design",
+    "remote"
+   ],
+   "url": "https://www.indeed.com/q-remote-3d-motion-designer-jobs.html"
+  },
+  "indeedflexibleremote3dmotiongraphicsdesigner|": {
+   "acronym": "Flexible Remote 3D Motion Graphics Designer · Indeed",
+   "category": "motion",
+   "company": "Indeed",
+   "deadline": "2027-01-04",
+   "id": 185,
+   "kind": "mundo",
+   "level": null,
+   "location": "Remoto (Worldwide)",
+   "name": "Flexible Remote 3D Motion Graphics Designer",
+   "posted": "2026-12-05",
+   "real_deadline": false,
+   "reminded": [],
+   "salary": null,
+   "topics": [
+    "3D",
+    "motion graphics",
+    "remote"
+   ],
+   "url": "https://www.indeed.com/q-remote-3d-motion-graphics-designer-jobs.html"
   },
   "indeedmotiondesigner|": {
    "acronym": "Motion Designer · Indeed",
@@ -1288,6 +1541,27 @@
    ],
    "url": "https://justidjobs.com/jobs"
   },
+  "kinelomarketingcontentinternparttime|est": {
+   "acronym": "Marketing & Content Intern (Part-Time) · Kinelo",
+   "category": "grafico",
+   "company": "Kinelo",
+   "deadline": "2027-01-07",
+   "id": 173,
+   "kind": "mundo",
+   "level": "estágio",
+   "location": "Remoto (USA)",
+   "name": "Marketing & Content Intern (Part-Time)",
+   "posted": null,
+   "real_deadline": false,
+   "reminded": [],
+   "salary": "$50,000 - $74,999 USD",
+   "topics": [
+    "marketing",
+    "content",
+    "internship"
+   ],
+   "url": "https://weworkremotely.com/remote-jobs-Graphic%20Design"
+  },
   "kiwicoincindustrialdesignerproductdesignerphysicalproductscontractor|": {
    "acronym": "Industrial Designer / Product Designer (Physical Products) - Contractor · KiwiCo, Inc.",
    "category": "produto",
@@ -1346,6 +1620,28 @@
    "salary": "$120k – $160k",
    "topics": [],
    "url": "https://wellfound.com/role/r/designer"
+  },
+  "leetisconsultoriaderhdesignereeditordevdeo|": {
+   "acronym": "Designer e Editor de Vídeo · Leetis | Consultoria de RH",
+   "category": "motion",
+   "company": "Leetis | Consultoria de RH",
+   "deadline": "2027-01-07",
+   "id": 186,
+   "kind": "brasil",
+   "level": null,
+   "location": "Remoto (Brasil)",
+   "name": "Designer e Editor de Vídeo",
+   "posted": null,
+   "real_deadline": false,
+   "reminded": [],
+   "salary": null,
+   "topics": [
+    "editor de vídeo",
+    "motion design",
+    "premiere",
+    "after effects"
+   ],
+   "url": "https://www.instagram.com/p/DBjS8nXOYT0"
   },
   "leetisdesignereeditordevdeo|": {
    "acronym": "Designer e Editor de Vídeo · Leetis",
@@ -1452,6 +1748,28 @@
     "remote"
    ],
    "url": "https://br.indeed.com/q-projetista-de-m%C3%B3veis-planejados-remoto-vagas.html"
+  },
+  "luluandgeorgiafurnituredesigner|": {
+   "acronym": "Furniture Designer · Lulu and Georgia",
+   "category": "moveis",
+   "company": "Lulu and Georgia",
+   "deadline": "2027-01-07",
+   "id": 175,
+   "kind": "mundo",
+   "level": null,
+   "location": "Remoto (Worldwide)",
+   "name": "Furniture Designer",
+   "posted": null,
+   "real_deadline": false,
+   "reminded": [],
+   "salary": "$80,000 a year",
+   "topics": [
+    "furniture",
+    "interior",
+    "design",
+    "remote"
+   ],
+   "url": "https://www.simplyhired.com/q-furniture-designer-l-remote-%5D-jobs.html"
   },
   "lulugeorgiaassociatedesigner|ple": {
    "acronym": "Associate Designer · Lulu & Georgia",
@@ -1621,6 +1939,28 @@
     "after effects"
    ],
    "url": "https://www.melhoresempregos.com/vaga/motion-designer-diretor-de-arte/remoto/452629"
+  },
+  "mercuryseniorproductdesignercardscredit|sen": {
+   "acronym": "Senior Product Designer - Cards & Credit · Mercury",
+   "category": "produto",
+   "company": "Mercury",
+   "deadline": "2026-12-20",
+   "id": 181,
+   "kind": "mundo",
+   "level": "senior",
+   "location": "Remoto (USA/Canada)",
+   "name": "Senior Product Designer - Cards & Credit",
+   "posted": "2026-11-20",
+   "real_deadline": false,
+   "reminded": [],
+   "salary": null,
+   "topics": [
+    "product",
+    "design",
+    "senior",
+    "remote"
+   ],
+   "url": "https://weworkremotely.com/remote-jobs/search?term=designer"
   },
   "metadesigneruxuiii|": {
    "acronym": "Designer UX/UI II · Meta",
@@ -1792,6 +2132,27 @@
    ],
    "url": "https://jobgether.com/remote-jobs/motion-designer"
   },
+  "octushubeditordevdeoplenomotionia|": {
+   "acronym": "Editor de Vídeo Pleno - Motion & IA · Octus Hub",
+   "category": "motion",
+   "company": "Octus Hub",
+   "deadline": "2027-01-07",
+   "id": 191,
+   "kind": "brasil",
+   "level": null,
+   "location": "Remoto (Brasil)",
+   "name": "Editor de Vídeo Pleno - Motion & IA",
+   "posted": null,
+   "real_deadline": false,
+   "reminded": [],
+   "salary": null,
+   "topics": [
+    "editor de vídeo",
+    "motion graphics",
+    "ia"
+   ],
+   "url": "https://remotar.com.br/job/126947/octus-hub/editor-de-video-pleno-motion-and-ia"
+  },
   "octushubeditordevdeoplenomotionia|ple": {
    "acronym": "Editor de Vídeo Pleno - Motion & IA · Octus Hub",
    "category": "motion",
@@ -1812,6 +2173,28 @@
     "inteligência artificial"
    ],
    "url": "https://remotar.com.br/job/126947/octus-hub/editor-de-video-pleno-motion-and-ia"
+  },
+  "okxsocialmotionbranddesigner|ple": {
+   "acronym": "Social & Motion Brand Designer · OKX",
+   "category": "motion",
+   "company": "OKX",
+   "deadline": "2026-12-19",
+   "id": 182,
+   "kind": "mundo",
+   "level": "pleno",
+   "location": "Remoto (United Kingdom)",
+   "name": "Social & Motion Brand Designer",
+   "posted": "2026-11-19",
+   "real_deadline": false,
+   "reminded": [],
+   "salary": null,
+   "topics": [
+    "motion",
+    "brand",
+    "design",
+    "remote"
+   ],
+   "url": "https://weworkremotely.com/remote-jobs/search?term=designer"
   },
   "orcabrandsindustrialdesignerconsumerproducts|jun": {
    "acronym": "Industrial Designer (Consumer Products) · Orca Brands",
@@ -1984,6 +2367,27 @@
    ],
    "url": "https://remotar.com.br/job/166905/pessoalize-rh/designer-grafico"
   },
+  "pessoalizerhdesignergrfico|ple": {
+   "acronym": "Designer Gráfico · Pessoalize RH",
+   "category": "grafico",
+   "company": "Pessoalize RH",
+   "deadline": "2027-01-07",
+   "id": 165,
+   "kind": "brasil",
+   "level": "pleno",
+   "location": "Remoto (Brasil)",
+   "name": "Designer Gráfico",
+   "posted": null,
+   "real_deadline": false,
+   "reminded": [],
+   "salary": null,
+   "topics": [
+    "graphic",
+    "remote",
+    "full‑time"
+   ],
+   "url": "https://remotar.com.br/job/166905/pessoalize-rh/designer-grafico"
+  },
   "pessoasocialmediadesignereditordevdeojnior|jún": {
    "acronym": "Editor de vídeo júnior · Pessoa Social Media / Designer",
    "category": "motion",
@@ -2025,6 +2429,48 @@
     "Senior"
    ],
    "url": "https://uxjobs.io/place/remote"
+  },
+  "politiacademyeditoradevdeos|": {
+   "acronym": "Editor(a) de Vídeos · Politi Academy",
+   "category": "motion",
+   "company": "Politi Academy",
+   "deadline": "2027-01-04",
+   "id": 187,
+   "kind": "brasil",
+   "level": null,
+   "location": "Remoto (Brasil)",
+   "name": "Editor(a) de Vídeos",
+   "posted": "2026-12-05",
+   "real_deadline": false,
+   "reminded": [],
+   "salary": null,
+   "topics": [
+    "editor de vídeo",
+    "motion graphics",
+    "after effects"
+   ],
+   "url": "https://br.indeed.com/q-motion-design-l-remoto-vagas.html"
+  },
+  "politiacademymotiondesigner|": {
+   "acronym": "Motion Designer · Politi Academy",
+   "category": "motion",
+   "company": "Politi Academy",
+   "deadline": "2027-01-07",
+   "id": 188,
+   "kind": "brasil",
+   "level": null,
+   "location": "Remoto (Brasil)",
+   "name": "Motion Designer",
+   "posted": null,
+   "real_deadline": false,
+   "reminded": [],
+   "salary": null,
+   "topics": [
+    "motion design",
+    "after effects",
+    "video performance"
+   ],
+   "url": "https://www.simplyhired.com.br/search?q=de+motion+designer&l=remoto"
   },
   "politiacademypublisherandtrainingmotiongraphicsdesigner|": {
    "acronym": "Motion Graphics Designer · Politi Academy Publisher and Training",
@@ -2090,6 +2536,27 @@
    ],
    "url": "https://in.linkedin.com/jobs/view/remote-video-editors-motion-designers-3d-animators-freelance-at-quantumstrat-4484621722"
   },
+  "remotarcommotiondesigner|": {
+   "acronym": "Motion Designer · Remotar.com",
+   "category": "motion",
+   "company": "Remotar.com",
+   "deadline": "2027-01-07",
+   "id": 190,
+   "kind": "brasil",
+   "level": null,
+   "location": "Remoto (Brasil)",
+   "name": "Motion Designer",
+   "posted": null,
+   "real_deadline": false,
+   "reminded": [],
+   "salary": null,
+   "topics": [
+    "after effects",
+    "premiere",
+    "cinema 4d"
+   ],
+   "url": "https://remotar.com.br/job/169936/euro-m/motion-designer"
+  },
   "remotarseniorgraphicdesigner|sên": {
    "acronym": "Senior Graphic Designer · Remotar",
    "category": "grafico",
@@ -2152,6 +2619,69 @@
    ],
    "url": "https://remote.co/remote-jobs/graphic-design"
   },
+  "remoterocketshipdesignergrficosnior|sên": {
+   "acronym": "Designer Gráfico Sênior · RemoteRocketship",
+   "category": "grafico",
+   "company": "RemoteRocketship",
+   "deadline": "2027-01-07",
+   "id": 164,
+   "kind": "mundo",
+   "level": "sênior",
+   "location": "Remoto (Worldwide)",
+   "name": "Designer Gráfico Sênior",
+   "posted": null,
+   "real_deadline": false,
+   "reminded": [],
+   "salary": "$14.300 - $30.000 / ano",
+   "topics": [
+    "senior",
+    "remote",
+    "graphic"
+   ],
+   "url": "https://www.remoterocketship.com/br/vagas/designer-grafico"
+  },
+  "remoterocketshipdiretordeartepj|lea": {
+   "acronym": "Diretor de Arte – PJ · RemoteRocketship",
+   "category": "grafico",
+   "company": "RemoteRocketship",
+   "deadline": "2027-01-07",
+   "id": 169,
+   "kind": "brasil",
+   "level": "lead",
+   "location": "Remoto (Brasil)",
+   "name": "Diretor de Arte – PJ",
+   "posted": null,
+   "real_deadline": false,
+   "reminded": [],
+   "salary": null,
+   "topics": [
+    "art‑direction",
+    "remote",
+    "pj"
+   ],
+   "url": "https://www.remoterocketship.com/br/vagas/diretor-de-arte"
+  },
+  "remoterocketshipeditoradevdeo|ini": {
+   "acronym": "Editor(a) de Vídeo · RemoteRocketship",
+   "category": "motion",
+   "company": "RemoteRocketship",
+   "deadline": "2027-01-07",
+   "id": 194,
+   "kind": "mundo",
+   "level": "iniciante",
+   "location": "Remoto (Worldwide)",
+   "name": "Editor(a) de Vídeo",
+   "posted": null,
+   "real_deadline": false,
+   "reminded": [],
+   "salary": "$17,600 - $22,000 / ano",
+   "topics": [
+    "editor de vídeo",
+    "direct response",
+    "ia"
+   ],
+   "url": "https://www.remoterocketship.com/br/vagas/editor-de-video"
+  },
   "remoterocketshipfreelanceartdirector|sen": {
    "acronym": "Freelance Art Director · Remote Rocket Ship",
    "category": "grafico",
@@ -2171,6 +2701,27 @@
     "branding"
    ],
    "url": "https://www.remoterocketship.com/us/jobs/art-director"
+  },
+  "remoterocketshipseniorgraphicdesigner|sên": {
+   "acronym": "Senior Graphic Designer · RemoteRocketship",
+   "category": "grafico",
+   "company": "RemoteRocketship",
+   "deadline": "2027-01-07",
+   "id": 166,
+   "kind": "mundo",
+   "level": "sênior",
+   "location": "Remoto (Worldwide)",
+   "name": "Senior Graphic Designer",
+   "posted": null,
+   "real_deadline": false,
+   "reminded": [],
+   "salary": null,
+   "topics": [
+    "senior",
+    "graphic",
+    "remote"
+   ],
+   "url": "https://remotar.com.br/job/170382"
   },
   "remoterocketshipseniormotiondesigner|sen": {
    "acronym": "Senior Motion Designer · Remote Rocketship",
@@ -2232,6 +2783,27 @@
     "illustration"
    ],
    "url": "https://www.careersincreative.com/jobs/remote/graphic-design"
+  },
+  "seatgeeksenioruxdesigner|sên": {
+   "acronym": "Senior UX Designer · Seat Geek",
+   "category": "uiux",
+   "company": "Seat Geek",
+   "deadline": "2027-01-05",
+   "id": 174,
+   "kind": "mundo",
+   "level": "sênior",
+   "location": "Remoto (Worldwide)",
+   "name": "Senior UX Designer",
+   "posted": "2026-12-06",
+   "real_deadline": false,
+   "reminded": [],
+   "salary": "$100,000 or more USD",
+   "topics": [
+    "UX",
+    "design",
+    "remote"
+   ],
+   "url": "https://weworkremotely.com/remote-jobs-ui-ux-design"
   },
   "sellercrowdproductdesigner|": {
    "acronym": "Product Designer · SellerCrowd",
@@ -2295,6 +2867,28 @@
     "CRO"
    ],
    "url": "https://br.linkedin.com/jobs/view/designer-pleno-ux-ui-at-topshare-4348519495"
+  },
+  "slidesvagaseditoradevdeomotiondesignerpj|": {
+   "acronym": "Editor(a) de Vídeo & Motion Designer (PJ) · Sólides Vagas",
+   "category": "motion",
+   "company": "Sólides Vagas",
+   "deadline": "2027-01-07",
+   "id": 189,
+   "kind": "brasil",
+   "level": null,
+   "location": "Remoto (Brasil)",
+   "name": "Editor(a) de Vídeo & Motion Designer (PJ)",
+   "posted": null,
+   "real_deadline": false,
+   "reminded": [],
+   "salary": null,
+   "topics": [
+    "editor de vídeo",
+    "motion design",
+    "premiere",
+    "after effects"
+   ],
+   "url": "https://vagas.solides.com.br/vaga/729756/editor28a29-de-videos-e-motion-designer-28remoto-pj29"
   },
   "slidesvagaseditoradevdeosemotiondesignerremotopj|": {
    "acronym": "Editor(a) de Vídeos e Motion Designer (Remoto - PJ) · Sólides Vagas",
@@ -2464,6 +3058,27 @@
    ],
    "url": "https://weworkremotely.com/remote-jobs-product-design"
   },
+  "tebraproductdesigner|ple": {
+   "acronym": "Product Designer · Tebra",
+   "category": "uiux",
+   "company": "Tebra",
+   "deadline": "2026-12-16",
+   "id": 177,
+   "kind": "mundo",
+   "level": "pleno",
+   "location": "Remoto (Worldwide)",
+   "name": "Product Designer",
+   "posted": "2026-11-16",
+   "real_deadline": false,
+   "reminded": [],
+   "salary": null,
+   "topics": [
+    "product",
+    "design",
+    "remote"
+   ],
+   "url": "https://uiuxdesignerjobs.com/jobs/mid-level-product-designer"
+  },
   "teclatuxdesignerespecialistapj|sên": {
    "acronym": "UX Designer Especialista - PJ · Tecla T",
    "category": "uiux",
@@ -2485,6 +3100,27 @@
     "PJ"
    ],
    "url": "https://remotar.com.br/job/168861/tecla-t/ux-designer-especialista-pj-or-remoto"
+  },
+  "telnyxmotiondesigner|": {
+   "acronym": "Motion Designer · Telnyx",
+   "category": "motion",
+   "company": "Telnyx",
+   "deadline": "2027-01-07",
+   "id": 192,
+   "kind": "mundo",
+   "level": null,
+   "location": "Remoto (Worldwide)",
+   "name": "Motion Designer",
+   "posted": null,
+   "real_deadline": false,
+   "reminded": [],
+   "salary": null,
+   "topics": [
+    "video",
+    "animation",
+    "after effects"
+   ],
+   "url": "https://br.linkedin.com/jobs/view/motion-designer-remote-at-telnyx-4345184950"
   },
   "thatchbranddesigner|": {
    "acronym": "Brand Designer · Thatch",
@@ -2836,6 +3472,27 @@
    ],
    "url": "https://www.ziprecruiter.com/Jobs/Remote-3D-Motion-Designer"
   },
+  "variousziprecruiterlistingremote3dmotiondesigner|sen": {
+   "acronym": "Remote 3D Motion Designer · Various",
+   "category": "motion",
+   "company": "Various (ZipRecruiter listing)",
+   "deadline": "2027-01-07",
+   "id": 183,
+   "kind": "mundo",
+   "level": "senior",
+   "location": "Remoto (Worldwide)",
+   "name": "Remote 3D Motion Designer",
+   "posted": "2026-12-08",
+   "real_deadline": false,
+   "reminded": [],
+   "salary": "$40 - $55/hr",
+   "topics": [
+    "3D",
+    "motion graphics",
+    "video editing"
+   ],
+   "url": "https://www.ziprecruiter.com/Jobs/Remote-3D-Motion-Designer"
+  },
   "variousziprecruiterlistingremotefurnituredesigner|": {
    "acronym": "Remote Furniture Designer · Various",
    "category": "moveis",
@@ -2898,6 +3555,27 @@
     "launches"
    ],
    "url": "https://br.linkedin.com/jobs/freelance-motion-graphic-designer-vagas"
+  },
+  "vmlenterprisesolutionsmotiondesigner|sên": {
+   "acronym": "Motion Designer · VML Enterprise Solutions",
+   "category": "motion",
+   "company": "VML Enterprise Solutions",
+   "deadline": "2026-12-27",
+   "id": 193,
+   "kind": "mundo",
+   "level": "sênior",
+   "location": "Remoto (Worldwide)",
+   "name": "Motion Designer",
+   "posted": "2026-11-27",
+   "real_deadline": false,
+   "reminded": [],
+   "salary": null,
+   "topics": [
+    "motion design",
+    "animation",
+    "video"
+   ],
+   "url": "https://nomadesdigitais.com/vaga/170298-video-editor-senior"
   },
   "wayfairfurnituredesigner|": {
    "acronym": "Furniture Designer · Wayfair",
@@ -3108,7 +3786,7 @@
   }
  },
  "ignored": [],
- "next_id": 163,
+ "next_id": 195,
  "next_sub": 1,
  "offset": 37884420,
  "subs": []
