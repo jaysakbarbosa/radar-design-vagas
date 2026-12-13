@@ -357,28 +357,6 @@
    ],
    "url": "https://br.indeed.com/q-brand-designer-pj-l-remoto-vagas.html"
   },
-  "brightscoutdesignerdeprodutouiux|": {
-   "acronym": "Designer de Produto (UI/UX) · BrightScout",
-   "category": "produto",
-   "company": "BrightScout",
-   "deadline": "2026-12-12",
-   "id": 129,
-   "kind": "mundo",
-   "level": null,
-   "location": "Remoto (Worldwide)",
-   "name": "Designer de Produto (UI/UX)",
-   "posted": "2026-11-12",
-   "real_deadline": false,
-   "reminded": [],
-   "salary": null,
-   "topics": [
-    "UI",
-    "UX",
-    "Product Design",
-    "Remote"
-   ],
-   "url": "https://www.remoterocketship.com/br/vagas/designer-de-produto"
-  },
   "brockcabinetsfurnituredesigner|": {
    "acronym": "Furniture Designer · Brock Cabinets",
    "category": "moveis",
@@ -656,27 +634,6 @@
     "prototyping"
    ],
    "url": "https://remotar.com.br/job/171381/compass.uol/uxui-product-designer-or-senior"
-  },
-  "confidentialhrtechconsultingseniormotiondesigner|sên": {
-   "acronym": "Senior Motion Designer · HR Tech Consulting",
-   "category": "motion",
-   "company": "Confidential HR Tech Consulting",
-   "deadline": "2026-12-12",
-   "id": 80,
-   "kind": "mundo",
-   "level": "sênior",
-   "location": "Remoto (Worldwide)",
-   "name": "Senior Motion Designer",
-   "posted": "2026-11-12",
-   "real_deadline": false,
-   "reminded": [],
-   "salary": null,
-   "topics": [
-    "generative AI",
-    "After Effects",
-    "remote"
-   ],
-   "url": "https://www.remoterocketship.com/us/jobs/motion-designer"
   },
   "crewvisionremoteuiuxproductdesigner|": {
    "acronym": "Remote UI/UX Product Designer · Crewvision",
@@ -2145,23 +2102,6 @@
     "pj"
    ],
    "url": "https://br.indeed.com/q-motion-design-l-remoto-vagas.html"
-  },
-  "konjiproductdesigner|": {
-   "acronym": "Product Designer · Konji",
-   "category": "produto",
-   "company": "Konji",
-   "deadline": "2026-12-12",
-   "id": 48,
-   "kind": "mundo",
-   "level": null,
-   "location": "Remoto (United States)",
-   "name": "Product Designer",
-   "posted": "2026-11-12",
-   "real_deadline": false,
-   "reminded": [],
-   "salary": "$120k – $160k",
-   "topics": [],
-   "url": "https://wellfound.com/role/r/designer"
   },
   "leetisconsultoriaderhdesignereeditordevdeo|": {
    "acronym": "Designer e Editor de Vídeo · Leetis | Consultoria de RH",
@@ -3960,23 +3900,6 @@
    ],
    "url": "https://www.ziprecruiter.com/Jobs/Remote-Furniture-Designer"
   },
-  "unnamedstartupwellfoundlistingseniorproductdesigner|sên": {
-   "acronym": "Senior Product Designer · Unnamed Startup",
-   "category": "produto",
-   "company": "Unnamed Startup (Wellfound listing)",
-   "deadline": "2026-12-12",
-   "id": 47,
-   "kind": "mundo",
-   "level": "sênior",
-   "location": "Remoto (United States)",
-   "name": "Senior Product Designer",
-   "posted": "2026-11-12",
-   "real_deadline": false,
-   "reminded": [],
-   "salary": "$160k – $225k",
-   "topics": [],
-   "url": "https://wellfound.com/role/r/product-designer"
-  },
   "upworkfreelancefurnituredesignerupwork|ent": {
    "acronym": "Freelance Furniture Designer · Upwork",
    "category": "moveis",
@@ -4141,26 +4064,6 @@
    ],
    "url": "https://www.indeed.com/q-remote-interior-designer-jobs.html"
   },
-  "variouslinkedinlistingsfreelancemotiongraphicdesigner|fre": {
-   "acronym": "Freelance Motion Graphic Designer · Various",
-   "category": "motion",
-   "company": "Various (LinkedIn listings)",
-   "deadline": "2026-12-12",
-   "id": 20,
-   "kind": "brasil",
-   "level": "freelance",
-   "location": "Remoto (Brasil)",
-   "name": "Freelance Motion Graphic Designer",
-   "posted": "2026-11-12",
-   "real_deadline": false,
-   "reminded": [],
-   "salary": null,
-   "topics": [
-    "motion graphics",
-    "video editing"
-   ],
-   "url": "https://br.linkedin.com/jobs/freelance-motion-graphic-designer-vagas"
-  },
   "variouswantremoteremoteuiuxdesigner|": {
    "acronym": "Remote UI/UX Designer · WantRemote",
    "category": "uiux",
@@ -4181,27 +4084,6 @@
     "product design"
    ],
    "url": "https://wantremote.com/jobs/ux-ui-designer"
-  },
-  "variousziprecruiteraggregationvirtualinteriordesigner|": {
-   "acronym": "Virtual Interior Designer · Various",
-   "category": "moveis",
-   "company": "Various (ZipRecruiter aggregation)",
-   "deadline": "2026-12-12",
-   "id": 44,
-   "kind": "mundo",
-   "level": null,
-   "location": "Remoto (Worldwide)",
-   "name": "Virtual Interior Designer",
-   "posted": "2026-11-12",
-   "real_deadline": false,
-   "reminded": [],
-   "salary": "$55,000 - $60,000 per year",
-   "topics": [
-    "interior",
-    "virtual",
-    "remote"
-   ],
-   "url": "https://www.ziprecruiter.com/Jobs/Virtual-Interior-Designer/-in-Atlanta,GA"
   },
   "variousziprecruiterlistingfoundingproductdesigner|lea": {
    "acronym": "Founding Product Designer · Various",
