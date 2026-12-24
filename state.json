@@ -461,14 +461,14 @@
    "level": "senior",
    "location": "Remoto (Worldwide)",
    "name": "Senior Art Director",
-   "posted": "2026-12-09",
+   "posted": null,
    "real_deadline": false,
    "reminded": [],
    "salary": "$120k - $160k per year",
    "topics": [
     "art direction",
-    "brand",
-    "creative leadership"
+    "branding",
+    "design"
    ],
    "url": "https://dynamitejobs.co/skill/remote-design-jobs"
   },
@@ -514,6 +514,27 @@
    ],
    "url": "https://www.indeed.com/q-work-from-home-furniture-design-l-remote-jobs.html"
   },
+  "brqproductdesigner|": {
+   "acronym": "Product Designer · BRQ",
+   "category": "produto",
+   "company": "BRQ",
+   "deadline": "2027-01-23",
+   "id": 344,
+   "kind": "brasil",
+   "level": null,
+   "location": "Remoto (Brasil)",
+   "name": "Product Designer",
+   "posted": null,
+   "real_deadline": false,
+   "reminded": [],
+   "salary": null,
+   "topics": [
+    "product",
+    "design",
+    "finance"
+   ],
+   "url": "https://remotar.com.br/job/166720/brq/product-designer"
+  },
   "calmcomseniorproductdesigner|sên": {
    "acronym": "Senior Product Designer · Calm.com",
    "category": "produto",
@@ -557,6 +578,27 @@
    ],
    "url": "https://weworkremotely.com/remote-jobs-product-designer"
   },
+  "catakorgraphicdesigner|": {
+   "acronym": "Graphic Designer · Cata-Kor",
+   "category": "grafico",
+   "company": "Cata-Kor",
+   "deadline": "2027-01-23",
+   "id": 369,
+   "kind": "mundo",
+   "level": null,
+   "location": "Remoto (Worldwide)",
+   "name": "Graphic Designer",
+   "posted": null,
+   "real_deadline": false,
+   "reminded": [],
+   "salary": "$10,000 - $25,000 USD",
+   "topics": [
+    "graphic",
+    "design",
+    "full-time"
+   ],
+   "url": "https://weworkremotely.com/remote-jobs/graphic-designer-cata-kor"
+  },
   "catakorproductdesigner|ple": {
    "acronym": "Product Designer · Cata‑Kor",
    "category": "uiux",
@@ -577,27 +619,6 @@
     "remote"
    ],
    "url": "https://weworkremotely.com/remote-jobs-product-designer"
-  },
-  "cellafurnituredesigner|": {
-   "acronym": "Furniture Designer · Cella",
-   "category": "moveis",
-   "company": "Cella",
-   "deadline": "2026-12-23",
-   "id": 105,
-   "kind": "mundo",
-   "level": null,
-   "location": "Remoto (Worldwide)",
-   "name": "Furniture Designer",
-   "posted": "2026-11-23",
-   "real_deadline": false,
-   "reminded": [],
-   "salary": null,
-   "topics": [
-    "cabinet",
-    "furniture",
-    "remote"
-   ],
-   "url": "https://www.indeed.com/q-furniture-designer-l-remote,-jobs.html"
   },
   "cjsestofadosauxiliardeprojetosdemveiseestofados|mei": {
    "acronym": "Auxiliar de Projetos de Móveis e Estofados · CJS Estofados",
@@ -656,8 +677,8 @@
    "reminded": [],
    "salary": null,
    "topics": [
-    "product design",
-    "remoto"
+    "product",
+    "design"
    ],
    "url": "https://vagasuxdesigner.com.br/vagas-ux-designer-remoto"
   },
@@ -824,12 +845,53 @@
    "reminded": [],
    "salary": null,
    "topics": [
-    "pós‑produção",
-    "sound design",
-    "Adobe Premiere",
-    "After Effects"
+    "edição",
+    "motion design",
+    "sound design"
    ],
    "url": "https://remotar.com.br/job/156037/conta-azul/editor(a)-e-motion-designer"
+  },
+  "cortexseniorproductdesigner|sen": {
+   "acronym": "Senior Product Designer · Cortex",
+   "category": "produto",
+   "company": "Cortex",
+   "deadline": "2027-01-12",
+   "id": 352,
+   "kind": "mundo",
+   "level": "senior",
+   "location": "Remoto (USA)",
+   "name": "Senior Product Designer",
+   "posted": "2026-12-13",
+   "real_deadline": false,
+   "reminded": [],
+   "salary": "$100,000 or more USD",
+   "topics": [
+    "product design",
+    "UI/UX",
+    "remote"
+   ],
+   "url": "https://weworkremotely.com/remote-jobs/cortex-senior-product-designer"
+  },
+  "cortexseniorproductdesigner|sên": {
+   "acronym": "Senior Product Designer · Cortex",
+   "category": "produto",
+   "company": "Cortex",
+   "deadline": "2027-01-23",
+   "id": 368,
+   "kind": "mundo",
+   "level": "sênior",
+   "location": "Remoto (Worldwide)",
+   "name": "Senior Product Designer",
+   "posted": null,
+   "real_deadline": false,
+   "reminded": [],
+   "salary": null,
+   "topics": [
+    "senior",
+    "product",
+    "design"
+   ],
+   "url": "https://weworkremotely.com/remote-jobs/senior-product-designer-cortex"
   },
   "crewvisionremoteuiuxproductdesigner|": {
    "acronym": "Remote UI/UX Product Designer · Crewvision",
@@ -851,6 +913,28 @@
     "Full-Time"
    ],
    "url": "https://remoteok.com/remote-jobs/remote-ui-ux-product-designer-crewvision-1093681"
+  },
+  "cyrmanagementdesignergrfico|": {
+   "acronym": "Designer Gráfico · CYR Management",
+   "category": "grafico",
+   "company": "CYR Management",
+   "deadline": "2027-01-08",
+   "id": 341,
+   "kind": "brasil",
+   "level": null,
+   "location": "Remoto (Brasil)",
+   "name": "Designer Gráfico",
+   "posted": "2026-12-09",
+   "real_deadline": false,
+   "reminded": [],
+   "salary": "$1.200 - $2.000 / ano",
+   "topics": [
+    "paid social",
+    "e-mail",
+    "MMS",
+    "performance"
+   ],
+   "url": "https://www.remoterocketship.com/br/vagas/diretor-de-arte"
   },
   "dailyremotemotiondesignervideoeditoraienabled|": {
    "acronym": "Motion Designer / Video Editor – AI-Enabled · DailyRemote",
@@ -891,6 +975,27 @@
     "freelance",
     "interior design",
     "custom homes"
+   ],
+   "url": "https://www.indeed.com/q-furniture-designer-remote-jobs.html"
+  },
+  "datagrateincfreelanceinteriordesignerremote|": {
+   "acronym": "Freelance Interior Designer (Remote) · Datagrate, Inc.",
+   "category": "moveis",
+   "company": "Datagrate, Inc.",
+   "deadline": "2027-01-15",
+   "id": 360,
+   "kind": "mundo",
+   "level": null,
+   "location": "Remoto (Worldwide)",
+   "name": "Freelance Interior Designer (Remote)",
+   "posted": "2026-12-16",
+   "real_deadline": false,
+   "reminded": [],
+   "salary": null,
+   "topics": [
+    "interior",
+    "freelance",
+    "remote"
    ],
    "url": "https://www.indeed.com/q-furniture-designer-remote-jobs.html"
   },
@@ -1019,6 +1124,48 @@
     "remote"
    ],
    "url": "https://www.indeed.com/q-furniture-designer-l-remote-jobs.html"
+  },
+  "dublincaremotelistinghomeexperiencedesignerremote|": {
+   "acronym": "Home Experience Designer (Remote) · Dublin, CA",
+   "category": "moveis",
+   "company": "Dublin, CA (Remote listing)",
+   "deadline": "2027-01-23",
+   "id": 364,
+   "kind": "mundo",
+   "level": null,
+   "location": "Remoto (Worldwide)",
+   "name": "Home Experience Designer (Remote)",
+   "posted": "2026-12-24",
+   "real_deadline": false,
+   "reminded": [],
+   "salary": "$80K - $90K",
+   "topics": [
+    "home",
+    "experience",
+    "remote"
+   ],
+   "url": "https://www.ziprecruiter.com/Jobs/Remote-Furniture-Designer"
+  },
+  "duovozzinteligenciadiretoradearte|": {
+   "acronym": "Diretor(a) de Arte · DuoVozz Inteligencia",
+   "category": "grafico",
+   "company": "DuoVozz Inteligencia",
+   "deadline": "2027-01-21",
+   "id": 343,
+   "kind": "brasil",
+   "level": null,
+   "location": "Remoto (Brasil)",
+   "name": "Diretor(a) de Arte",
+   "posted": "2026-12-22",
+   "real_deadline": false,
+   "reminded": [],
+   "salary": null,
+   "topics": [
+    "design gráfico",
+    "home office",
+    "diretor de arte"
+   ],
+   "url": "https://adnews.trampos.co?page=3&path=jserrors%2Fjserrors%2Fspa%2Fajax%2Faggregate"
   },
   "duovozzintelignciadiretordearte|sen": {
    "acronym": "Diretor de Arte · DuoVozz Inteligência",
@@ -1154,17 +1301,17 @@
    "company": "Euro M",
    "deadline": "2026-12-31",
    "id": 111,
-   "kind": "mundo",
+   "kind": "brasil",
    "level": null,
-   "location": "Remoto (Worldwide)",
+   "location": "Remoto (Brasil)",
    "name": "Motion Designer",
    "posted": null,
    "real_deadline": false,
    "reminded": [],
    "salary": null,
    "topics": [
-    "After Effects",
-    "Cinema 4D",
+    "after effects",
+    "cinema 4d",
     "agile"
    ],
    "url": "https://remotar.com.br/job/169936/euro-m/motion-designer"
@@ -1179,7 +1326,7 @@
    "level": "senior",
    "location": "Remoto (Worldwide)",
    "name": "Senior Illustrator (with 3D Skills)",
-   "posted": "2026-12-09",
+   "posted": null,
    "real_deadline": false,
    "reminded": [],
    "salary": "$12.2k - $27.5k per year",
@@ -1282,12 +1429,12 @@
    "id": 236,
    "kind": "mundo",
    "level": "sênior",
-   "location": "Remoto (Ontario, CA)",
+   "location": "Remoto (Worldwide)",
    "name": "Senior Furniture Designer",
-   "posted": null,
+   "posted": "2026-12-07",
    "real_deadline": false,
    "reminded": [],
-   "salary": "$100,000 - $150,000",
+   "salary": null,
    "topics": [
     "furniture",
     "senior",
@@ -1443,9 +1590,51 @@
    ],
    "url": "https://www.linkedin.com/jobs/remote-industrial-design-jobs"
   },
-  "geopixelanalistadesigneruxproduto|ple": {
+  "garden3dmotiondesigner|": {
+   "acronym": "Motion Designer · garden3d",
+   "category": "motion",
+   "company": "garden3d",
+   "deadline": "2027-01-23",
+   "id": 354,
+   "kind": "mundo",
+   "level": null,
+   "location": "Remoto (Worldwide)",
+   "name": "Motion Designer",
+   "posted": null,
+   "real_deadline": false,
+   "reminded": [],
+   "salary": "$100,000 or more USD",
+   "topics": [
+    "motion design",
+    "contract",
+    "remote"
+   ],
+   "url": "https://weworkremotely.com/remote-jobs/garden3d-motion-designer"
+  },
+  "geopixelanalistadesigneruxproduto|": {
    "acronym": "Analista Designer UX / Produto · Geopixel",
    "category": "uiux",
+   "company": "Geopixel",
+   "deadline": "2027-01-23",
+   "id": 346,
+   "kind": "brasil",
+   "level": null,
+   "location": "Remoto (Brasil)",
+   "name": "Analista Designer UX / Produto",
+   "posted": null,
+   "real_deadline": false,
+   "reminded": [],
+   "salary": null,
+   "topics": [
+    "UX",
+    "produto",
+    "design system"
+   ],
+   "url": "https://remotar.com.br/job/165449/geopixel/analista-designer-ux-produto"
+  },
+  "geopixelanalistadesigneruxproduto|ple": {
+   "acronym": "Analista Designer UX / Produto · Geopixel",
+   "category": "produto",
    "company": "Geopixel",
    "deadline": "2027-01-16",
    "id": 283,
@@ -1458,11 +1647,53 @@
    "reminded": [],
    "salary": null,
    "topics": [
-    "UX",
-    "produto",
-    "design systems"
+    "ux",
+    "product",
+    "design"
    ],
    "url": "https://remotar.com.br/job/165449/geopixel/analista-designer-ux-produto"
+  },
+  "glassdooragregadormotiongraphicsdesignerremotebrasil|sên": {
+   "acronym": "Motion Graphics Designer Remote – Brasil · Glassdoor",
+   "category": "motion",
+   "company": "Glassdoor (agregador)",
+   "deadline": "2027-01-23",
+   "id": 381,
+   "kind": "brasil",
+   "level": "sênior",
+   "location": "Remoto (Brasil)",
+   "name": "Motion Graphics Designer Remote – Brasil",
+   "posted": null,
+   "real_deadline": false,
+   "reminded": [],
+   "salary": null,
+   "topics": [
+    "motion graphics",
+    "after effects",
+    "editor de vídeo"
+   ],
+   "url": "https://www.glassdoor.com.br/Vaga/motion-graphics-designer-remote-vagas-SRCH_KO0,31.htm"
+  },
+  "glintsmotiondesignervideoeditorremotepaidsubmission|": {
+   "acronym": "Motion Designer & Video Editor (Remote, Paid Submission) · Glints",
+   "category": "motion",
+   "company": "Glints",
+   "deadline": "2027-01-23",
+   "id": 376,
+   "kind": "mundo",
+   "level": null,
+   "location": "Remoto (Worldwide)",
+   "name": "Motion Designer & Video Editor (Remote, Paid Submission)",
+   "posted": null,
+   "real_deadline": false,
+   "reminded": [],
+   "salary": null,
+   "topics": [
+    "Motion Design",
+    "Video Editing",
+    "Remote"
+   ],
+   "url": "https://glints.com/id/en/opportunities/jobs/motion-designer-and-video-editor-remote-paid-submission/613fa3c7-290d-433e-bbfd-e2c6b4a0d8d5"
   },
   "goiniagomotiondesignersnior|sên": {
    "acronym": "Motion Designer sênior · Goinia / GO",
@@ -1504,6 +1735,26 @@
     "Storytelling"
    ],
    "url": "https://dynamitejobs.co/skill/remote-graphic-design-jobs"
+  },
+  "greenlightseniorproductdesigner|sen": {
+   "acronym": "Senior Product Designer · Greenlight",
+   "category": "produto",
+   "company": "Greenlight",
+   "deadline": "2027-01-10",
+   "id": 353,
+   "kind": "mundo",
+   "level": "senior",
+   "location": "Remoto (USA)",
+   "name": "Senior Product Designer",
+   "posted": "2026-12-11",
+   "real_deadline": false,
+   "reminded": [],
+   "salary": null,
+   "topics": [
+    "product design",
+    "remote"
+   ],
+   "url": "https://weworkremotely.com/remote-jobs/greenlight-senior-product-designer"
   },
   "greenparkgraphicdesignerende|": {
    "acronym": "Graphic Designer (EN, DE) · Greenpark",
@@ -1566,6 +1817,27 @@
     "remote"
    ],
    "url": "https://x.com/vagadesign?lang=en"
+  },
+  "grupopadrodesignerdeprodutodesignerindustrialcosmticosemateriaisplsticos|": {
+   "acronym": "Designer de Produto / Designer Industrial – Cosméticos e Materiais Plásticos · Grupo Padrão",
+   "category": "moveis",
+   "company": "Grupo Padrão",
+   "deadline": "2027-01-23",
+   "id": 351,
+   "kind": "brasil",
+   "level": null,
+   "location": "Remoto (Brasil)",
+   "name": "Designer de Produto / Designer Industrial – Cosméticos e Materiais Plásticos",
+   "posted": null,
+   "real_deadline": false,
+   "reminded": [],
+   "salary": null,
+   "topics": [
+    "industrial design",
+    "cosmetics",
+    "materials"
+   ],
+   "url": "https://br.linkedin.com/jobs/industrial-designer-vagas"
   },
   "gunghoonlineentertainmentamericainc3danimatorfulltime|ple": {
    "acronym": "3D Animator (Full-Time) · GungHo Online Entertainment America, Inc.",
@@ -1904,6 +2176,67 @@
    ],
    "url": "https://br.indeed.com/q-motion-designer-l-remoto-vagas.html"
   },
+  "indeedagregadoranimadoroumotiondesign|": {
+   "acronym": "Animador ou Motion Design · Indeed",
+   "category": "motion",
+   "company": "Indeed (agregador)",
+   "deadline": "2027-01-23",
+   "id": 380,
+   "kind": "brasil",
+   "level": null,
+   "location": "Remoto (Brasil)",
+   "name": "Animador ou Motion Design",
+   "posted": null,
+   "real_deadline": false,
+   "reminded": [],
+   "salary": null,
+   "topics": [
+    "animador",
+    "motion design"
+   ],
+   "url": "https://br.indeed.com/q-animador-ou-motion-design-vagas.html"
+  },
+  "indeedagregadormotiondesigner|": {
+   "acronym": "Motion Designer · Indeed",
+   "category": "motion",
+   "company": "Indeed (agregador)",
+   "deadline": "2027-01-23",
+   "id": 379,
+   "kind": "brasil",
+   "level": null,
+   "location": "Remoto (Brasil)",
+   "name": "Motion Designer",
+   "posted": null,
+   "real_deadline": false,
+   "reminded": [],
+   "salary": null,
+   "topics": [
+    "motion graphics",
+    "after effects"
+   ],
+   "url": "https://br.indeed.com/q-motion-designer-l-remoto-vagas.html"
+  },
+  "indeedcmfindustrialdesigner|": {
+   "acronym": "CMF Industrial Designer · Indeed",
+   "category": "moveis",
+   "company": "Indeed",
+   "deadline": "2027-01-23",
+   "id": 349,
+   "kind": "mundo",
+   "level": null,
+   "location": "Remoto (Worldwide)",
+   "name": "CMF Industrial Designer",
+   "posted": null,
+   "real_deadline": false,
+   "reminded": [],
+   "salary": null,
+   "topics": [
+    "CMF",
+    "industrial design",
+    "materials"
+   ],
+   "url": "https://www.indeed.com/q-cmf-industrial-designer-jobs.html"
+  },
   "indeedflexibleremote3dmotiondesigner|": {
    "acronym": "Flexible Remote 3D Motion Designer · Indeed",
    "category": "motion",
@@ -1946,6 +2279,27 @@
    ],
    "url": "https://www.indeed.com/q-remote-3d-motion-graphics-designer-jobs.html"
   },
+  "indeedgraphicdesignerremoteparttime|": {
+   "acronym": "Graphic Designer (Remote) – Part Time · Indeed",
+   "category": "grafico",
+   "company": "Indeed",
+   "deadline": "2027-01-23",
+   "id": 339,
+   "kind": "mundo",
+   "level": null,
+   "location": "Remoto (Worldwide)",
+   "name": "Graphic Designer (Remote) – Part Time",
+   "posted": null,
+   "real_deadline": false,
+   "reminded": [],
+   "salary": null,
+   "topics": [
+    "graphic design",
+    "illustration",
+    "part-time"
+   ],
+   "url": "https://www.indeed.com/q-graphic-designer-illustrator-part-time-remote-jobs.html"
+  },
   "indeedlistingflexibleremoteartdirectorgraphicdesigner|sen": {
    "acronym": "Flexible Remote Art Director Graphic Designer · Indeed",
    "category": "grafico",
@@ -1967,6 +2321,48 @@
    ],
    "url": "https://www.indeed.com/q-remote-art-director-graphic-designer-l-los-angeles,-ca-jobs.html"
   },
+  "indeedlistingremotemotiongraphicseditor|": {
+   "acronym": "Remote Motion Graphics Editor · Indeed",
+   "category": "motion",
+   "company": "Indeed Listing",
+   "deadline": "2027-01-05",
+   "id": 374,
+   "kind": "mundo",
+   "level": null,
+   "location": "Remoto (Worldwide)",
+   "name": "Remote Motion Graphics Editor",
+   "posted": "2026-12-06",
+   "real_deadline": false,
+   "reminded": [],
+   "salary": null,
+   "topics": [
+    "Motion Graphics",
+    "Editor",
+    "Remote"
+   ],
+   "url": "https://www.indeed.com/q-remote-motion-graphics-editor-jobs.html"
+  },
+  "indeedlulugeorgiafurnituredesignerremote|": {
+   "acronym": "Furniture Designer (Remote) · Lulu & Georgia",
+   "category": "moveis",
+   "company": "Indeed (Lulu & Georgia)",
+   "deadline": "2027-01-14",
+   "id": 359,
+   "kind": "mundo",
+   "level": null,
+   "location": "Remoto (Worldwide)",
+   "name": "Furniture Designer (Remote)",
+   "posted": "2026-12-15",
+   "real_deadline": false,
+   "reminded": [],
+   "salary": null,
+   "topics": [
+    "furniture",
+    "interior",
+    "remote"
+   ],
+   "url": "https://www.indeed.com/q-furniture-design-l-remote-jobs.html"
+  },
   "indeedmotiondesigner|": {
    "acronym": "Motion Designer · Indeed",
    "category": "motion",
@@ -1987,6 +2383,26 @@
     "3d"
    ],
    "url": "https://br.indeed.com/q-motion-designer-l-remoto,-brasil-vagas.html"
+  },
+  "indeedremoteartdirectorgraphicdesigner|": {
+   "acronym": "Remote Art Director Graphic Designer · Indeed",
+   "category": "grafico",
+   "company": "Indeed",
+   "deadline": "2027-01-23",
+   "id": 340,
+   "kind": "mundo",
+   "level": null,
+   "location": "Remoto (Worldwide)",
+   "name": "Remote Art Director Graphic Designer",
+   "posted": null,
+   "real_deadline": false,
+   "reminded": [],
+   "salary": null,
+   "topics": [
+    "art direction",
+    "graphic design"
+   ],
+   "url": "https://www.indeed.com/q-Remote-Art-Director-Graphic-Designer-jobs.html"
   },
   "indeedvariouslistingsfurnituredesignerflexibleremote|": {
    "acronym": "Furniture Designer – Flexible · Indeed",
@@ -2045,15 +2461,15 @@
    "reminded": [],
    "salary": null,
    "topics": [
-    "UX",
-    "UI",
-    "Power BI"
+    "ux",
+    "ui",
+    "power bi"
    ],
    "url": "https://vagasuxdesigner.com.br/vagas-ux-designer-remoto"
   },
   "innolevelsservicedesigner|": {
    "acronym": "Service Designer · Innolevels",
-   "category": "moveis",
+   "category": "produto",
    "company": "Innolevels",
    "deadline": "2027-01-10",
    "id": 220,
@@ -2066,8 +2482,7 @@
    "reminded": [],
    "salary": null,
    "topics": [
-    "service design",
-    "remoto"
+    "service design"
    ],
    "url": "https://vagasuxdesigner.com.br/vagas-ux-designer-remoto"
   },
@@ -2086,8 +2501,7 @@
    "reminded": [],
    "salary": null,
    "topics": [
-    "UX",
-    "remoto"
+    "ux"
    ],
    "url": "https://vagasuxdesigner.com.br/vagas-ux-designer-remoto"
   },
@@ -2233,6 +2647,26 @@
    "topics": [],
    "url": "https://wellfound.com/jobs/3750118-storytelling-designer-video-editor"
   },
+  "jmfserviosadministrativoseprojetosltdadesignerdeprodutojmfserviosadministrativoseprojetosltda|": {
+   "acronym": "Designer de Produto – JMF Serviços Administrativos e Projetos LTDA · JMF Serviços Administrativos e Projetos LTDA",
+   "category": "produto",
+   "company": "JMF Serviços Administrativos e Projetos LTDA",
+   "deadline": "2027-01-23",
+   "id": 350,
+   "kind": "brasil",
+   "level": null,
+   "location": "Remoto (Brasil)",
+   "name": "Designer de Produto – JMF Serviços Administrativos e Projetos LTDA",
+   "posted": null,
+   "real_deadline": false,
+   "reminded": [],
+   "salary": "R$ 8.000 – R$ 9.000 por mês",
+   "topics": [
+    "product design",
+    "remote"
+   ],
+   "url": "https://www.simplyhired.com.br/search?q=designer+de+produto&l=remote"
+  },
   "jobgetherproductdesignersnior|sên": {
    "acronym": "Product Designer Sênior · Jobgether",
    "category": "produto",
@@ -2329,12 +2763,13 @@
    "posted": null,
    "real_deadline": false,
    "reminded": [],
-   "salary": null,
+   "salary": "$15 - $115/hour",
    "topics": [
-    "digital illustration",
-    "marketing collateral"
+    "graphic design",
+    "illustration",
+    "UI design"
    ],
-   "url": "https://uk.linkedin.com/jobs/view/graphic-designer-remote-at-jobs-ai-4403835725"
+   "url": "https://uk.linkedin.com/jobs/view/graphic-designer-remote-at-jobs-ai-4403873967"
   },
   "joobleseniorinteriordesignerluxuryresidential|sên": {
    "acronym": "Senior Interior Designer – Luxury Residential · Jooble",
@@ -2539,9 +2974,10 @@
    "reminded": [],
    "salary": null,
    "topics": [
-    "product design",
-    "UI",
-    "UX"
+    "product",
+    "design",
+    "ui",
+    "ux"
    ],
    "url": "https://remotar.com.br/job/164081/konclui/product-designer-uiux-designer"
   },
@@ -2567,6 +3003,27 @@
    ],
    "url": "https://www.instagram.com/p/DBjS8nXOYT0"
   },
+  "leetisdesignereeditordevdeo100remoto|": {
+   "acronym": "Designer e Editor de Vídeo - 100% Remoto · Leetis",
+   "category": "motion",
+   "company": "Leetis",
+   "deadline": "2027-01-23",
+   "id": 378,
+   "kind": "brasil",
+   "level": null,
+   "location": "Remoto (Brasil)",
+   "name": "Designer e Editor de Vídeo - 100% Remoto",
+   "posted": null,
+   "real_deadline": false,
+   "reminded": [],
+   "salary": null,
+   "topics": [
+    "designer",
+    "editor de vídeo",
+    "motion design"
+   ],
+   "url": "https://www.instagram.com/p/DBjS8nXOYT0"
+  },
   "leetisdesignereeditordevdeo|": {
    "acronym": "Designer e Editor de Vídeo · Leetis",
    "category": "motion",
@@ -2588,26 +3045,26 @@
    ],
    "url": "https://www.instagram.com/p/DBjS8nXOYT0"
   },
-  "levelfivedesignsseniorinteriordesignerdesigndevelopment|sên": {
-   "acronym": "Senior Interior Designer | Design Development · Level Five Designs",
-   "category": "moveis",
-   "company": "Level Five Designs",
-   "deadline": "2026-12-23",
-   "id": 60,
+  "linkedinpulsegraphicdesignerremoterecruitment2026|": {
+   "acronym": "Graphic Designer (Remote) Recruitment 2026 · LinkedIn Pulse",
+   "category": "grafico",
+   "company": "LinkedIn Pulse",
+   "deadline": "2027-01-23",
+   "id": 338,
    "kind": "mundo",
-   "level": "sênior",
+   "level": null,
    "location": "Remoto (Worldwide)",
-   "name": "Senior Interior Designer | Design Development",
-   "posted": "2026-11-23",
+   "name": "Graphic Designer (Remote) Recruitment 2026",
+   "posted": null,
    "real_deadline": false,
    "reminded": [],
-   "salary": null,
+   "salary": "Up to ₹35,000",
    "topics": [
-    "interior",
-    "design",
-    "senior"
+    "graphic design",
+    "branding",
+    "digital marketing"
    ],
-   "url": "https://www.linkedin.com/jobs/remote-interior-design-jobs"
+   "url": "https://www.linkedin.com/pulse/graphic-designer-remote-recruitment-2026-somi-pandit-bjgzf"
   },
   "loussodesignsinctechnicalfurnituredesignerworkorderspecialist|": {
    "acronym": "Technical Furniture Designer & Work Order Specialist · Lousso Designs Inc.",
@@ -2777,6 +3234,26 @@
     "Senior"
    ],
    "url": "https://uxjobs.io/place/remote"
+  },
+  "manhattannyremotelistinginteriordesignerremote|": {
+   "acronym": "Interior Designer (Remote) · Manhattan, NY",
+   "category": "moveis",
+   "company": "Manhattan, NY (Remote listing)",
+   "deadline": "2027-01-23",
+   "id": 363,
+   "kind": "mundo",
+   "level": null,
+   "location": "Remoto (Worldwide)",
+   "name": "Interior Designer (Remote)",
+   "posted": "2026-12-24",
+   "real_deadline": false,
+   "reminded": [],
+   "salary": "$85K - $125K",
+   "topics": [
+    "interior",
+    "remote"
+   ],
+   "url": "https://www.ziprecruiter.com/Jobs/Remote-Furniture-Designer"
   },
   "mantasleepseniorindustrialdesigner|sen": {
    "acronym": "Senior Industrial Designer · Manta Sleep",
@@ -2963,11 +3440,32 @@
    "reminded": [],
    "salary": null,
    "topics": [
-    "product",
-    "design",
-    "remote"
+    "product design",
+    "UX",
+    "design system"
    ],
    "url": "https://remotar.com.br/job/136706/mercos/designer-de-produto"
+  },
+  "mercuryseniorproductdesignerpersonalbanking|sên": {
+   "acronym": "Senior Product Designer - Personal Banking · Mercury",
+   "category": "produto",
+   "company": "Mercury",
+   "deadline": "2027-01-23",
+   "id": 367,
+   "kind": "brasil",
+   "level": "sênior",
+   "location": "Remoto (Brasil)",
+   "name": "Senior Product Designer - Personal Banking",
+   "posted": null,
+   "real_deadline": false,
+   "reminded": [],
+   "salary": null,
+   "topics": [
+    "senior",
+    "product",
+    "banking"
+   ],
+   "url": "https://weworkremotely.com/remote-jobs/senior-product-designer-personal-banking"
   },
   "micro1ai3danimatormotiondesigner|": {
    "acronym": "3D Animator & Motion Designer · Micro1 AI",
@@ -3090,9 +3588,9 @@
    "reminded": [],
    "salary": null,
    "topics": [
-    "specialist",
-    "product",
-    "design"
+    "product design",
+    "estratégia",
+    "arquitetura de informação"
    ],
    "url": "https://remotar.com.br/job/174471/more/product-designer-especialista-or-more-(remota-com-idas-pontuais-ao-escritorio-em-sao-paulo)"
   },
@@ -3137,28 +3635,6 @@
    ],
    "url": "https://remoteleaf.com/company/neo-group/graphic-designer-smm-belarus"
   },
-  "newgenfreelancemotiondesigneranimator|": {
-   "acronym": "Freelance Motion Designer / Animator · NewGen",
-   "category": "motion",
-   "company": "NewGen",
-   "deadline": "2026-12-23",
-   "id": 67,
-   "kind": "mundo",
-   "level": null,
-   "location": "Remoto (Worldwide)",
-   "name": "Freelance Motion Designer / Animator",
-   "posted": "2026-11-23",
-   "real_deadline": false,
-   "reminded": [],
-   "salary": "$300 - $600 / day",
-   "topics": [
-    "motion design",
-    "animation",
-    "freelance",
-    "remote"
-   ],
-   "url": "https://www.remoterocketship.com/us/jobs/motion-designer"
-  },
   "octushubeditordevdeoplenomotionia|": {
    "acronym": "Editor de Vídeo Pleno - Motion & IA · Octus Hub",
    "category": "motion",
@@ -3195,9 +3671,9 @@
    "reminded": [],
    "salary": null,
    "topics": [
-    "IA",
+    "edição",
     "motion graphics",
-    "tráfego pago"
+    "inteligência artificial"
    ],
    "url": "https://remotar.com.br/job/126947/octus-hub/editor-de-video-pleno-motion-and-ia"
   },
@@ -3390,6 +3866,27 @@
     "consumer electronics"
    ],
    "url": "httpshttps://arc.dev/remote-jobs/j/orca-brands-physical-product-designer-consumer-electronics-products-remote-full-time-oh39xd1ejf"
+  },
+  "ozeaninternationalincindustrialdesignerremote|": {
+   "acronym": "Industrial Designer – Remote · OZEAN INTERNATIONAL INC",
+   "category": "moveis",
+   "company": "OZEAN INTERNATIONAL INC",
+   "deadline": "2027-01-23",
+   "id": 348,
+   "kind": "mundo",
+   "level": null,
+   "location": "Remoto (Worldwide)",
+   "name": "Industrial Designer – Remote",
+   "posted": null,
+   "real_deadline": false,
+   "reminded": [],
+   "salary": "US$ 28,00 - US$ 32,00 por hora",
+   "topics": [
+    "industrial design",
+    "product design",
+    "kids drinkware"
+   ],
+   "url": "https://www.glassdoor.com.br/Vaga/remote-industrial-designer-vagas-SRCH_IL.0,6_IS11047_KO7,26.htm"
   },
   "ozeaninternationalincphysicalproductdesigner|": {
    "acronym": "Physical Product Designer · OZEAN INTERNATIONAL INC",
@@ -3618,6 +4115,27 @@
    ],
    "url": "https://uxjobs.io/place/remote"
   },
+  "policymeseniorproductdesignerremote|sên": {
+   "acronym": "Senior Product Designer (Remote) · PolicyMe",
+   "category": "produto",
+   "company": "PolicyMe",
+   "deadline": "2027-01-06",
+   "id": 361,
+   "kind": "mundo",
+   "level": "sênior",
+   "location": "Remoto (Worldwide)",
+   "name": "Senior Product Designer (Remote)",
+   "posted": "2026-12-07",
+   "real_deadline": false,
+   "reminded": [],
+   "salary": "$100,000 - $150,000",
+   "topics": [
+    "product",
+    "senior",
+    "remote"
+   ],
+   "url": "https://www.linkedin.com/jobs/view/senior-product-designer-remote-4325144328"
+  },
   "politiacademyeditoradevdeos|": {
    "acronym": "Editor(a) de Vídeos · Politi Academy",
    "category": "motion",
@@ -3759,14 +4277,15 @@
    "reminded": [],
    "salary": null,
    "topics": [
-    "product",
-    "design"
+    "product design",
+    "Figma",
+    "design systems"
    ],
    "url": "https://remotar.com.br/job/162830"
   },
   "remotardesignerdeprodutouiux|": {
    "acronym": "Designer de Produto (UI/UX) · Remotar",
-   "category": "uiux",
+   "category": "produto",
    "company": "Remotar",
    "deadline": "2027-01-16",
    "id": 282,
@@ -3779,9 +4298,9 @@
    "reminded": [],
    "salary": null,
    "topics": [
-    "product design",
-    "UI",
-    "UX"
+    "ui",
+    "ux",
+    "design system"
    ],
    "url": "https://remotar.com.br/job/160275"
   },
@@ -3841,9 +4360,10 @@
    "reminded": [],
    "salary": null,
    "topics": [
-    "product design",
-    "UX",
-    "UI"
+    "product",
+    "design",
+    "ux",
+    "ui"
    ],
    "url": "https://remotar.com.br/job/168388"
   },
@@ -3911,6 +4431,26 @@
    ],
    "url": "https://remotar.com.br/job/168861"
   },
+  "remotehabitsinteriordesigner|": {
+   "acronym": "Interior Designer · Remote Habits",
+   "category": "grafico",
+   "company": "Remote Habits",
+   "deadline": "2027-01-23",
+   "id": 371,
+   "kind": "mundo",
+   "level": null,
+   "location": "Remoto (Worldwide)",
+   "name": "Interior Designer",
+   "posted": null,
+   "real_deadline": false,
+   "reminded": [],
+   "salary": null,
+   "topics": [
+    "interior",
+    "design"
+   ],
+   "url": "https://remotehabits.com/job/interior-designer-0b95fb"
+  },
   "remotehuntremotedesigneruxui|": {
    "acronym": "Remote Designer (UX/UI) · Remote Hunt",
    "category": "uiux",
@@ -3947,11 +4487,31 @@
    "reminded": [],
    "salary": null,
    "topics": [
+    "branding",
     "graphic design",
-    "brand identity",
-    "digital"
+    "visual communication"
    ],
    "url": "https://www.remotejobs.com/jobs/graphic-brand-designer-400b2b56"
+  },
+  "remotejobsio3dmotiondesigner|": {
+   "acronym": "3D Motion Designer · RemoteJobs.io",
+   "category": "motion",
+   "company": "RemoteJobs.io",
+   "deadline": "2027-01-23",
+   "id": 375,
+   "kind": "mundo",
+   "level": null,
+   "location": "Remoto (Worldwide)",
+   "name": "3D Motion Designer",
+   "posted": null,
+   "real_deadline": false,
+   "reminded": [],
+   "salary": null,
+   "topics": [
+    "3D",
+    "Motion Design"
+   ],
+   "url": "https://www.remotejobs.io/jobs/3d-motion-designer-cf3e9e18-a8dd-8871-8b15-ea9d6a6cf787"
   },
   "remoterocketshipdesignerdeprodutouiux|": {
    "acronym": "Designer de Produto (UI/UX) · Remote Rocketship",
@@ -4086,41 +4646,39 @@
    "company": "RemoteRocketship",
    "deadline": "2027-01-20",
    "id": 312,
-   "kind": "brasil",
+   "kind": "mundo",
    "level": "pleno",
-   "location": "Remoto (Brasil, Argentina, Colômbia)",
+   "location": "Remoto (Brasil, Argentina, Colômbia, Canadá)",
    "name": "UX Researcher",
    "posted": null,
    "real_deadline": false,
    "reminded": [],
    "salary": null,
    "topics": [
-    "UX research",
-    "remoto"
+    "ux research"
    ],
    "url": "https://www.remoterocketship.com/br/vagas/pesquisador-ux"
   },
-  "remotevariouscompaniesmotiondesigner|": {
-   "acronym": "Motion Designer · Remote (Various Companies)",
+  "roaddesignermotionjnior|est": {
+   "acronym": "Designer & Motion Júnior · Road",
    "category": "motion",
-   "company": "Remote (Various Companies)",
-   "deadline": "2026-12-23",
-   "id": 240,
-   "kind": "mundo",
-   "level": null,
-   "location": "Remoto (Worldwide)",
-   "name": "Motion Designer",
-   "posted": "2026-11-23",
+   "company": "Road",
+   "deadline": "2027-01-23",
+   "id": 377,
+   "kind": "brasil",
+   "level": "estágio",
+   "location": "Remoto (Brasil)",
+   "name": "Designer & Motion Júnior",
+   "posted": null,
    "real_deadline": false,
    "reminded": [],
-   "salary": "$98K - $113K / year",
+   "salary": null,
    "topics": [
+    "designer",
     "motion graphics",
-    "3D",
-    "remote",
-    "full-time"
+    "IA"
    ],
-   "url": "https://www.remoterocketship.com/jobs/motion-designer"
+   "url": "https://remotar.com.br/job/164594/road/designer-and-motion-junior"
   },
   "robustamotiondesignerremotertgimmediatehire|": {
    "acronym": "Motion Designer - Remote - RTG (Immediate Hire) · Robusta",
@@ -4149,16 +4707,16 @@
    "level": "sênior",
    "location": "Remoto (Worldwide)",
    "name": "Senior UX Designer",
-   "posted": "2026-12-06",
+   "posted": null,
    "real_deadline": false,
    "reminded": [],
    "salary": "$100,000 or more USD",
    "topics": [
-    "UX",
-    "design",
-    "remote"
+    "senior",
+    "ux",
+    "design"
    ],
-   "url": "https://weworkremotely.com/remote-jobs-ui-ux-design"
+   "url": "https://weworkremotely.com/remote-jobs/senior-ux-designer-seat-geek"
   },
   "seezmotiondesignervideoeditorcontract|": {
    "acronym": "Motion Designer / Video Editor (Contract) · Seez",
@@ -4177,27 +4735,26 @@
    "topics": [],
    "url": "https://himalayas.app/companies/seez/jobs/motion-designer-video-editor-contract-4699661707"
   },
-  "signetjewelerssrdesignerrealestateluxuryjewelryremote|sên": {
-   "acronym": "Sr. Designer Real Estate - Luxury Jewelry (REMOTE) · Signet Jewelers",
-   "category": "moveis",
-   "company": "Signet Jewelers",
-   "deadline": "2026-12-23",
-   "id": 61,
-   "kind": "mundo",
-   "level": "sênior",
-   "location": "Remoto (Worldwide)",
-   "name": "Sr. Designer Real Estate - Luxury Jewelry (REMOTE)",
-   "posted": "2026-11-23",
+  "segwaredesignerdeprodutouiuxpleno|ple": {
+   "acronym": "Designer de Produto UI/UX Pleno · Segware",
+   "category": "uiux",
+   "company": "Segware",
+   "deadline": "2027-01-23",
+   "id": 347,
+   "kind": "brasil",
+   "level": "pleno",
+   "location": "Remoto (Brasil)",
+   "name": "Designer de Produto UI/UX Pleno",
+   "posted": null,
    "real_deadline": false,
    "reminded": [],
    "salary": null,
    "topics": [
-    "real estate",
-    "luxury",
-    "jewelry",
-    "senior"
+    "UX",
+    "UI",
+    "produto"
    ],
-   "url": "https://www.linkedin.com/jobs/remote-interior-design-jobs"
+   "url": "https://remotar.com.br/job/138292/segware/designer-de-produto-uiux-pleno"
   },
   "slideseditoradevdeosemotiondesignerremotopj|": {
    "acronym": "Editor(a) de Vídeos e Motion Designer (Remoto - PJ) · Sólides",
@@ -4214,10 +4771,9 @@
    "reminded": [],
    "salary": null,
    "topics": [
-    "reels",
-    "TikTok",
-    "animações 2D",
-    "motion graphics"
+    "edição",
+    "motion graphics",
+    "animação 2D"
    ],
    "url": "https://vagas.solides.com.br/vaga/729756/editor28a29-de-videos-e-motion-designer-28remoto-pj29"
   },
@@ -4300,9 +4856,9 @@
    "reminded": [],
    "salary": null,
    "topics": [
-    "mid-level",
-    "product",
-    "design"
+    "product design",
+    "UX/UI",
+    "prototipação"
    ],
    "url": "https://remotar.com.br/job/162382/solides-tecnologia/designer-de-produto-pl"
   },
@@ -4326,6 +4882,48 @@
     "design systems"
    ],
    "url": "https://uiuxjobsboard.com/job/1330526-remote-anywhere-senior-product-designer-and-ux-researcher-remote"
+  },
+  "stripeproductdesignerterminal|": {
+   "acronym": "Product Designer, Terminal · Stripe",
+   "category": "produto",
+   "company": "Stripe",
+   "deadline": "2027-01-23",
+   "id": 366,
+   "kind": "mundo",
+   "level": null,
+   "location": "Remoto (Worldwide)",
+   "name": "Product Designer, Terminal",
+   "posted": null,
+   "real_deadline": false,
+   "reminded": [],
+   "salary": null,
+   "topics": [
+    "product",
+    "design",
+    "stripe"
+   ],
+   "url": "https://weworkremotely.com/remote-jobs/product-designer-terminal"
+  },
+  "studio61assistentedeartedesigngrficoedigital|": {
+   "acronym": "Assistente de Arte / Design Gráfico e Digital · Studio61",
+   "category": "grafico",
+   "company": "Studio61",
+   "deadline": "2027-01-19",
+   "id": 342,
+   "kind": "brasil",
+   "level": null,
+   "location": "Remoto (Brasil)",
+   "name": "Assistente de Arte / Design Gráfico e Digital",
+   "posted": "2026-12-20",
+   "real_deadline": false,
+   "reminded": [],
+   "salary": null,
+   "topics": [
+    "design gráfico",
+    "home office",
+    "assistente de arte"
+   ],
+   "url": "https://trampos.co/oportunidades/774352-assistente-de-arte"
   },
   "studiogigfurnituredesigner|": {
    "acronym": "Furniture Designer · studiogig",
@@ -4432,69 +5030,6 @@
    ],
    "url": "https://www.linkedin.com/jobs/remote-product-designer-jobs-in-north-america-jobs"
   },
-  "synthiresseniorproductdesignerremote160k250kyear|sên": {
-   "acronym": "Senior Product Designer (Remote | $160K–$250K/year) · Synthires",
-   "category": "produto",
-   "company": "Synthires",
-   "deadline": "2026-12-23",
-   "id": 62,
-   "kind": "mundo",
-   "level": "sênior",
-   "location": "Remoto (Worldwide)",
-   "name": "Senior Product Designer (Remote | $160K–$250K/year)",
-   "posted": "2026-11-23",
-   "real_deadline": false,
-   "reminded": [],
-   "salary": "$160K–$250K/year",
-   "topics": [
-    "product",
-    "design",
-    "senior"
-   ],
-   "url": "https://www.linkedin.com/jobs/remote-product-designer-jobs-chicago-il"
-  },
-  "synthiresvisualproductdesignerremote160k250kyear|ple": {
-   "acronym": "Visual Product Designer (Remote | $160K–$250K/year) · Synthires",
-   "category": "uiux",
-   "company": "Synthires",
-   "deadline": "2026-12-23",
-   "id": 64,
-   "kind": "mundo",
-   "level": "pleno",
-   "location": "Remoto (Worldwide)",
-   "name": "Visual Product Designer (Remote | $160K–$250K/year)",
-   "posted": "2026-11-23",
-   "real_deadline": false,
-   "reminded": [],
-   "salary": "$160K–$250K/year",
-   "topics": [
-    "visual",
-    "product",
-    "design"
-   ],
-   "url": "https://www.linkedin.com/jobs/remote-design-jobs-chicago-il"
-  },
-  "tebraproductdesigner|": {
-   "acronym": "Product Designer · Tebra",
-   "category": "produto",
-   "company": "Tebra",
-   "deadline": "2026-12-23",
-   "id": 65,
-   "kind": "mundo",
-   "level": null,
-   "location": "Remoto (Worldwide)",
-   "name": "Product Designer",
-   "posted": null,
-   "real_deadline": false,
-   "reminded": [],
-   "salary": null,
-   "topics": [
-    "product",
-    "design",
-    "remote"
-   ],
-   "url": "https://weworkremotely.com/remote-jobs-product-design"
-  },
   "teclatuxdesignerespecialistapjremoto|sên": {
    "acronym": "UX Designer Especialista - PJ / Remoto · Tecla T",
    "category": "uiux",
@@ -4559,26 +5094,26 @@
    ],
    "url": "https://br.linkedin.com/jobs/view/motion-designer-remote-at-telnyx-4345184950"
   },
-  "topstepstaffproductdesignervisualexperiencedesign|ple": {
-   "acronym": "Staff Product Designer, Visual & Experience Design · Topstep",
-   "category": "uiux",
-   "company": "Topstep",
-   "deadline": "2026-12-23",
-   "id": 63,
+  "theodpcorporationseniorfurnituredesignerremote|sên": {
+   "acronym": "Senior Furniture Designer (Remote) · The ODP Corporation",
+   "category": "moveis",
+   "company": "The ODP Corporation",
+   "deadline": "2027-01-23",
+   "id": 370,
    "kind": "mundo",
-   "level": "pleno",
+   "level": "sênior",
    "location": "Remoto (Worldwide)",
-   "name": "Staff Product Designer, Visual & Experience Design",
-   "posted": "2026-11-23",
+   "name": "Senior Furniture Designer (Remote)",
+   "posted": null,
    "real_deadline": false,
    "reminded": [],
    "salary": null,
    "topics": [
-    "visual",
-    "experience",
-    "design"
+    "furniture",
+    "design",
+    "senior"
    ],
-   "url": "https://www.linkedin.com/jobs/remote-product-designer-jobs-chicago-il"
+   "url": "https://www.linkedin.com/jobs/view/senior-furniture-designer-remote-at-the-odp-corporation-4323292948"
   },
   "toptalindustrialdesignerusbased|sen": {
    "acronym": "Industrial Designer - US Based · Toptal",
@@ -4639,7 +5174,8 @@
    "reminded": [],
    "salary": null,
    "topics": [
-    "product design",
+    "product",
+    "design",
     "junior"
    ],
    "url": "https://remotar.com.br/job/134482/turbi/product-designer-junior"
@@ -4664,6 +5200,49 @@
     "remote"
    ],
    "url": "https://wellfound.com/jobs/3744998-brand-graphic-designer-remote"
+  },
+  "twinejuniorbranddesignerremotecontract|est": {
+   "acronym": "Junior Brand Designer – Remote Contract · Twine",
+   "category": "grafico",
+   "company": "Twine",
+   "deadline": "2027-01-23",
+   "id": 337,
+   "kind": "mundo",
+   "level": "estágio",
+   "location": "Remoto (Worldwide)",
+   "name": "Junior Brand Designer – Remote Contract",
+   "posted": null,
+   "real_deadline": false,
+   "reminded": [],
+   "salary": null,
+   "topics": [
+    "brand design",
+    "branding",
+    "graphic design"
+   ],
+   "url": "https://www.linkedin.com/jobs/worked-at-ogilvy-&-mather-malaria-consortium-graphic-designer-yale-publishing-leadership-strategies-in-book-publishing-'graphic-designer'-'malaria-consortium'-'ogilvy-&-mather'-'yale'-jobs"
+  },
+  "uitifyproductdesigneruxui|": {
+   "acronym": "Product Designer (UX/UI) · Uitify",
+   "category": "produto",
+   "company": "Uitify",
+   "deadline": "2027-01-23",
+   "id": 345,
+   "kind": "brasil",
+   "level": null,
+   "location": "Remoto (Brasil)",
+   "name": "Product Designer (UX/UI)",
+   "posted": null,
+   "real_deadline": false,
+   "reminded": [],
+   "salary": null,
+   "topics": [
+    "product",
+    "design",
+    "ux",
+    "ui"
+   ],
+   "url": "https://remotar.com.br/job/115341/uitify/product-designer-(uxui)"
   },
   "unnamedclientviaziprecruiterassociateproductdesignerfurnitureandlighting|ple": {
    "acronym": "Associate Product Designer - Furniture and Lighting · Unnamed Client",
@@ -4791,6 +5370,49 @@
    ],
    "url": "https://www.ziprecruiter.com/Jobs/Remote-Furniture-Designer"
   },
+  "unspecifiedindeedfurnituredesignerremotefreelance|": {
+   "acronym": "Furniture Designer – Remote (Freelance) · Unspecified",
+   "category": "moveis",
+   "company": "Unspecified (Indeed)",
+   "deadline": "2027-01-06",
+   "id": 365,
+   "kind": "mundo",
+   "level": null,
+   "location": "Remoto (Worldwide)",
+   "name": "Furniture Designer – Remote (Freelance)",
+   "posted": "2026-12-07",
+   "real_deadline": false,
+   "reminded": [],
+   "salary": null,
+   "topics": [
+    "furniture",
+    "freelance",
+    "remote"
+   ],
+   "url": "https://www.indeed.com/q-furniture-designer-l-remote,-jobs.html"
+  },
+  "unspecifiedziprecruiterlistingassociateproductdesignerfurnitureandlightingremote|": {
+   "acronym": "Associate Product Designer - Furniture and Lighting (Remote) · Unspecified",
+   "category": "moveis",
+   "company": "Unspecified (ZipRecruiter listing)",
+   "deadline": "2027-01-23",
+   "id": 362,
+   "kind": "mundo",
+   "level": null,
+   "location": "Remoto (Worldwide)",
+   "name": "Associate Product Designer - Furniture and Lighting (Remote)",
+   "posted": "2026-12-24",
+   "real_deadline": false,
+   "reminded": [],
+   "salary": "$58K - $104K",
+   "topics": [
+    "furniture",
+    "lighting",
+    "associate",
+    "remote"
+   ],
+   "url": "https://www.ziprecruiter.com/Jobs/Remote-Furniture-Product-Designer"
+  },
   "upworkfreelancefurnituredesignerupwork|ent": {
    "acronym": "Freelance Furniture Designer · Upwork",
    "category": "moveis",
@@ -4912,8 +5534,8 @@
    "reminded": [],
    "salary": null,
    "topics": [
-    "product design",
-    "remoto"
+    "product",
+    "design"
    ],
    "url": "https://vagasuxdesigner.com.br/vagas-ux-designer-remoto"
   },
@@ -4932,8 +5554,8 @@
    "reminded": [],
    "salary": null,
    "topics": [
-    "UX",
-    "remoto"
+    "ux",
+    "designer"
    ],
    "url": "https://vagasuxdesigner.com.br/vagas-ux-designer-remoto"
   },
@@ -5162,6 +5784,70 @@
    ],
    "url": "https://wantremote.com/jobs/ux-ui-designer"
   },
+  "variousziprecruiteraggregateremotefurnituredesigner|": {
+   "acronym": "Remote Furniture Designer · Various",
+   "category": "moveis",
+   "company": "Various (ZipRecruiter aggregate)",
+   "deadline": "2027-01-23",
+   "id": 356,
+   "kind": "mundo",
+   "level": null,
+   "location": "Remoto (Worldwide)",
+   "name": "Remote Furniture Designer",
+   "posted": "2026-12-24",
+   "real_deadline": false,
+   "reminded": [],
+   "salary": "$49k-$115k",
+   "topics": [
+    "furniture",
+    "design",
+    "remote"
+   ],
+   "url": "https://www.ziprecruiter.com/Jobs/Remote-Furniture-Designer"
+  },
+  "variousziprecruiteraggregateremotefurnituredesignjobs|": {
+   "acronym": "Remote Furniture Design Jobs · Various",
+   "category": "moveis",
+   "company": "Various (ZipRecruiter aggregate)",
+   "deadline": "2027-01-23",
+   "id": 358,
+   "kind": "mundo",
+   "level": null,
+   "location": "Remoto (Worldwide)",
+   "name": "Remote Furniture Design Jobs",
+   "posted": "2026-12-24",
+   "real_deadline": false,
+   "reminded": [],
+   "salary": "$49k-$500k",
+   "topics": [
+    "furniture",
+    "design",
+    "remote"
+   ],
+   "url": "https://www.ziprecruiter.com/Jobs/Remote-Furniture-Design"
+  },
+  "variousziprecruiteraggregateremotefurnitureproductdesigner|": {
+   "acronym": "Remote Furniture Product Designer · Various",
+   "category": "moveis",
+   "company": "Various (ZipRecruiter aggregate)",
+   "deadline": "2027-01-23",
+   "id": 357,
+   "kind": "mundo",
+   "level": null,
+   "location": "Remoto (Worldwide)",
+   "name": "Remote Furniture Product Designer",
+   "posted": "2026-12-24",
+   "real_deadline": false,
+   "reminded": [],
+   "salary": "$131k-$188k",
+   "topics": [
+    "furniture",
+    "product",
+    "design",
+    "remote"
+   ],
+   "url": "https://www.ziprecruiter.com/Jobs/Remote-Furniture-Product-Designer"
+  },
   "variousziprecruitercontractremoteproductdesigner|ple": {
    "acronym": "Contract Remote Product Designer · Various",
    "category": "produto",
@@ -5309,6 +5995,27 @@
     "remote"
    ],
    "url": "https://jobgether.com/remote-jobs/furniture-design"
+  },
+  "vivodesignerdeproduto|ple": {
+   "acronym": "Designer de Produto · Vivo",
+   "category": "produto",
+   "company": "Vivo",
+   "deadline": "2026-12-31",
+   "id": 355,
+   "kind": "brasil",
+   "level": "pleno",
+   "location": "Remoto (Brasil)",
+   "name": "Designer de Produto",
+   "posted": "2026-12-10",
+   "real_deadline": true,
+   "reminded": [],
+   "salary": null,
+   "topics": [
+    "designer de produto",
+    "pleno",
+    "remoto"
+   ],
+   "url": "https://vivo.gupy.io"
   },
   "vmlenterprisesolutionsmotiondesigner|sên": {
    "acronym": "Motion Designer · VML Enterprise Solutions",
@@ -5473,8 +6180,7 @@
    "salary": null,
    "topics": [
     "art direction",
-    "graphic design",
-    "branding"
+    "graphic design"
    ],
    "url": "https://www.mediabistro.com/jobs/3543924959-wested-is-hiring-art-director-graphics-designer-remote-in-chehalis"
   },
@@ -5561,6 +6267,50 @@
    ],
    "url": "https://www.ziprecruiter.com/Jobs/Entry-Level-Remote-International-Graphic-Designer"
   },
+  "ziprecruiterlisting3dgeneralistfullyremote|": {
+   "acronym": "3D Generalist - Fully Remote · ZipRecruiter",
+   "category": "motion",
+   "company": "ZipRecruiter Listing",
+   "deadline": "2027-01-23",
+   "id": 372,
+   "kind": "mundo",
+   "level": null,
+   "location": "Remoto (Worldwide)",
+   "name": "3D Generalist - Fully Remote",
+   "posted": "2026-12-24",
+   "real_deadline": false,
+   "reminded": [],
+   "salary": "Up to $120/hr",
+   "topics": [
+    "3D",
+    "Generalist",
+    "Modeling",
+    "Rigging",
+    "Animation"
+   ],
+   "url": "https://www.ziprecruiter.com/Jobs/3D-Maya-Animation-Remote"
+  },
+  "ziprecruiterlistingfreelancevideoeditormotiondesigner|": {
+   "acronym": "Freelance Video Editor & Motion Designer · ZipRecruiter",
+   "category": "motion",
+   "company": "ZipRecruiter Listing",
+   "deadline": "2027-01-23",
+   "id": 373,
+   "kind": "mundo",
+   "level": null,
+   "location": "Remoto (Worldwide)",
+   "name": "Freelance Video Editor & Motion Designer",
+   "posted": "2026-12-24",
+   "real_deadline": false,
+   "reminded": [],
+   "salary": "$45 - $65/hr",
+   "topics": [
+    "Video Editing",
+    "Motion Design",
+    "Remote"
+   ],
+   "url": "https://www.ziprecruiter.com/Jobs/Remote-Motion-Graphics/2"
+  },
   "ziprecruitermotiondesignerremote|": {
    "acronym": "Motion Designer (Remote) · ZipRecruiter",
    "category": "motion",
@@ -5605,7 +6355,7 @@
   }
  },
  "ignored": [],
- "next_id": 337,
+ "next_id": 382,
  "next_sub": 1,
  "offset": 37884420,
  "subs": []
